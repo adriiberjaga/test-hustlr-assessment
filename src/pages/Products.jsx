@@ -1,5 +1,4 @@
-import React from "react";
-import { Footer, Navbar, Product } from "../components";
+import { Footer, Navbar } from "../components";
 import AdriTestProductCard from "../components/AdriTestProductCard";
 
 const Products = () => {

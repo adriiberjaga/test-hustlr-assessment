@@ -1,4 +1,4 @@
-import { Navbar, Main, Product, Footer } from "../components";
+import { Navbar, Main, Footer } from "../components";
 import AdriTestProductList from "../components/AdriTestProductList";
 
 function Home() {
