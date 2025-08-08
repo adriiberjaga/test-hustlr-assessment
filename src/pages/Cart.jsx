@@ -1,7 +1,7 @@
 import React from "react";
 import { Footer, Navbar } from "../components";
 import { useSelector, useDispatch } from "react-redux";
-import { addCart, delCart } from "../redux/action";
+import { addCart, clearCart, delCart } from "../redux/action";
 import { Link } from "react-router-dom";
 
 const Cart = () => {
@@ -28,6 +28,9 @@ const Cart = () => {
   };
   const removeItem = (product) => {
     dispatch(delCart(product));
+  };
+  const removeCart = () => {
+    dispatch(clearCart());
   };
 
   const ShowCart = () => {
@@ -129,7 +132,8 @@ const Cart = () => {
                   <div className="card-body">
                     <ul className="list-group list-group-flush">
                       <li className="list-group-item d-flex justify-content-between align-items-center border-0 px-0 pb-0">
-                        Products ({totalItems})<span>${Math.round(subtotal)}</span>
+                        Products ({totalItems})
+                        <span>${Math.round(subtotal)}</span>
                       </li>
                       <li className="list-group-item d-flex justify-content-between align-items-center px-0">
                         Shipping
@@ -151,6 +155,13 @@ const Cart = () => {
                     >
                       Go to checkout
                     </Link>
+
+                    <button
+                      onClick={removeCart}
+                      className="btn btn-danger btn-lg btn-block mt-2"
+                    >
+                      Clear Cart
+                    </button>
                   </div>
                 </div>
               </div>

@@ -36,8 +36,11 @@ const handleCart = (state = getInitialCart(), action) => {
       // Update localStorage
       localStorage.setItem("cart", JSON.stringify(updatedCart));
       return updatedCart;
-
-    default:
+      
+      case "CLEARCART":
+        localStorage.setItem("cart", JSON.stringify([]));
+      return [];
+        default:
       return state;
   }
 };
