@@ -1,8 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import toast from "react-hot-toast";
 import { useDispatch } from "react-redux";
 import { addCart } from "../redux/action";
+import toast from "react-hot-toast";
 
 const AdriTestProductCard = ({ product }) => {
   const dispatch = useDispatch();
